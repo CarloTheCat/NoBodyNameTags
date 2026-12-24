@@ -4,6 +4,8 @@ A lightweight BepInEx plugin for **Gorilla Tag (PCVR)** that hides the default n
 
 > **Recommended:** Pair this mod with **BingusNametags+++** for clean floating overhead nametags without duplicate chest text.
 
+<img width="1920" height="1080" alt="Gorilla Tag_2026-12-24_10-51-24" src="https://github.com/user-attachments/assets/fc1582d3-96a7-435e-8c92-5ac40903bb53" />
+
 ## Features
 - Automatically hides chest nametags on all players in the lobby.
 - Caches `VRRig` references with zero map scans and zero framerate impact.
